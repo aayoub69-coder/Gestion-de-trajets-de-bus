@@ -1,0 +1,182 @@
+# depslib dependency file v1.0
+1768148917 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\affiche.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"affiche.h"
+
+1768144849 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonction.h
+	"type.h"
+
+1768149283 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\type.h
+
+1768147076 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonction.h"
+
+1768148768 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctionbis.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionbis.h"
+
+1768148121 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctionlire.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+
+1768148905 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctiontri.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctiontri.h"
+	"fonctionbis.h"
+	"fonction.h"
+
+1768141461 source:c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+	"affiche.h"
+	"fonction.h"
+	"fonctionbis.h"
+	"fonctiontri.h"
+
+1768058965 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\affiche.h
+	"type.h"
+
+1768127639 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctionbis.h
+	"type.h"
+
+1767793672 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctionlire.h
+	"type.h"
+
+1768149625 c:\users\aayou\documents\codeblocksprojects\trajetsprojetfinal\sae_ranya_ayoub\fonctiontri.h
+	"type.h"
+
+1768493622 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctionbis.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionbis.h"
+
+1768493591 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctionbis.h
+	"type.h"
+
+1768400203 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\type.h
+
+1768491866 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctionlire.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+
+1768400156 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctionlire.h
+	"type.h"
+
+1768414486 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctiontri.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctiontri.h"
+	"fonctionbis.h"
+	"fonction.h"
+
+1768220777 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonctiontri.h
+	"type.h"
+
+1768409418 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonction.h
+	"type.h"
+
+1768400245 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+	"affiche.h"
+
+1768200665 c:\users\ladmin\documents\langagec\sae_ranya_ayoub\affiche.h
+	"type.h"
+
+1768493697 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\fonction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonction.h"
+	"fonctionbis.h"
+	"affiche.h"
+	"fonctiontri.h"
+
+1768414970 source:c:\users\ladmin\documents\langagec\sae_ranya_ayoub\affiche.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"affiche.h"
+	"fonction.h"
+	"fonctiontri.h"
+
+1768414970 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\affiche.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"affiche.h"
+	"fonction.h"
+	"fonctiontri.h"
+
+1768594322 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\affiche.h
+	"type.h"
+
+1768400203 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\type.h
+
+1768594373 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonction.h
+	"type.h"
+
+1768594502 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctiontri.h
+	"type.h"
+
+1768594009 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonction.h"
+	"fonctionbis.h"
+	"affiche.h"
+	"fonctiontri.h"
+
+1768594448 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctionbis.h
+	"type.h"
+
+1769011101 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctionbis.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionbis.h"
+
+1769076706 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctionlire.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+
+1768594477 c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctionlire.h
+	"type.h"
+
+1769073654 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\fonctiontri.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctiontri.h"
+	"fonctionbis.h"
+	"fonction.h"
+
+1768400245 source:c:\users\aayou\documents\but 1\innitiation dev\sae dev\sae_ranya_ayoub\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"fonctionlire.h"
+	"affiche.h"
+
